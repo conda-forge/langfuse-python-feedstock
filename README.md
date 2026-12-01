@@ -188,4 +188,5 @@ Feedstock Maintainers
 =====================
 
 * [@moritzwilksch](https://github.com/moritzwilksch/)
+* [@ytausch](https://github.com/ytausch/)
 

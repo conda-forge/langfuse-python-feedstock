@@ -10,7 +10,7 @@ source:
     sha256: 8cde9e91b44b53444906af9b37efa9c29c647a9f45f9f8435a638026cb3d4693
 
 build:
-  number: 0
+  number: 1
   script: ${{ PYTHON }} -m pip install .
   noarch: python
 
@@ -24,18 +24,21 @@ requirements:
     - httpx >=0.15.4,<1.0
     - pydantic >=2,<3
     - backoff >=1.10.0
-    - wrapt >=1.14,<2.0
+    - wrapt >=1.14,<3
     - packaging >=23.2,<27.0
-    - opentelemetry-api >=1.33.1,<2
-    - opentelemetry-sdk >=1.33.1,<2
-    - opentelemetry-exporter-otlp-proto-http >=1.33.1,<2
+    - opentelemetry-api >=1.45.0,<2
+    - opentelemetry-sdk >=1.45.0,<2
+    - opentelemetry-exporter-otlp-proto-http >=1.45.0,<2
+    - typing-extensions >=4.12.2,<5
 
 tests:
   - python:
       imports:
         - langfuse
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: A client library for accessing langfuse
@@ -46,3 +49,4 @@ about:
 extra:
   recipe-maintainers:
     - moritzwilksch
+    - ytausch
