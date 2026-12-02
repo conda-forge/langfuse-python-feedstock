@@ -1,5 +1,5 @@
 context:
-  version: "5.2.0"
+  version: "5.3.0"
 
 package:
   name: langfuse-python
@@ -7,10 +7,10 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/l/langfuse/langfuse-${{ version }}.tar.gz
-    sha256: 8cde9e91b44b53444906af9b37efa9c29c647a9f45f9f8435a638026cb3d4693
+    sha256: be20e84c01e4b1fd9a38116160ec5fe1c925f8e79d79006913575a84e08af669
 
 build:
-  number: 1
+  number: 0
   script: ${{ PYTHON }} -m pip install .
   noarch: python
 
